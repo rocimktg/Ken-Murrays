@@ -1,0 +1,1794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ken Murray's Air Conditioning & Heating | Irving, TX HVAC Since 1976</title>
+  <meta name="description" content="Family-owned HVAC service in Irving, TX since 1976. AC repair, heating, furnace installation & maintenance across DFW. Honest pricing, licensed & insured. Call (972) 254-7643." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ken Murray's Air Conditioning & Heating | Irving, TX" />
+  <meta property="og:description" content="Three generations of honest HVAC service in DFW since 1976. 5.0 stars on Google. Call (972) 254-7643." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/images/0.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/logos/logo.png" />
+
+  <!-- Google Analytics Placeholder -->
+  <!-- GA4 tag goes here -->
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ─── CSS VARIABLES ─────────────────────────────── */
+    :root {
+      --dark:    #062a38;
+      --primary: #0f6282;
+      --mid:     #1a8aad;
+      --bright:  #2eadd4;
+      --tint:    #d0eaf3;
+      --pale:    #edf6fb;
+      --white:   #ffffff;
+      --text:    #1a2e38;
+      --muted:   #5a7a88;
+
+      --font-head: 'Oswald', sans-serif;
+      --font-body: 'Source Sans 3', sans-serif;
+      --font-serif: 'Lora', serif;
+
+      --nav-h: 72px;
+      --transition: 300ms ease-in-out;
+    }
+
+    /* ─── RESET ─────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); color: var(--text); background: var(--white); overflow-x: hidden; }
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ─── UTILITY ────────────────────────────────────── */
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    .section-label {
+      font-family: var(--font-head);
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--mid);
+      margin-bottom: 10px;
+    }
+    .section-title {
+      font-family: var(--font-head);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--dark);
+      text-transform: uppercase;
+    }
+    .section-title span { color: var(--primary); }
+    .btn {
+      display: inline-block;
+      font-family: var(--font-head);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 14px 28px;
+      background: var(--primary);
+      color: var(--white);
+      border: 2px solid var(--primary);
+      cursor: pointer;
+      transition: background var(--transition), color var(--transition);
+    }
+    .btn:hover { background: var(--dark); border-color: var(--dark); }
+    .btn-outline {
+      background: transparent;
+      color: var(--primary);
+    }
+    .btn-outline:hover { background: var(--primary); color: var(--white); }
+    .rule {
+      border: none;
+      border-top: 3px solid var(--primary);
+      width: 48px;
+      margin: 16px 0 24px;
+    }
+
+    /* ─── NAVIGATION ─────────────────────────────────── */
+    #nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--nav-h);
+      background: var(--dark);
+      z-index: 999;
+      border-bottom: 3px solid var(--primary);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      gap: 20px;
+    }
+    .nav-logo img {
+      height: 44px;
+      width: auto;
+    }
+    .nav-links {
+      display: flex;
+      gap: 4px;
+      align-items: center;
+    }
+    .nav-links a {
+      font-family: var(--font-head);
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--tint);
+      padding: 6px 10px;
+      transition: color var(--transition);
+    }
+    .nav-links a:hover { color: var(--bright); }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .nav-phone {
+      font-family: var(--font-head);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--bright);
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+      transition: color var(--transition);
+    }
+    .nav-phone:hover { color: var(--white); }
+    .nav-cta {
+      font-family: var(--font-head);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 10px 18px;
+      background: var(--primary);
+      color: var(--white);
+      border: 2px solid var(--primary);
+      white-space: nowrap;
+      transition: background var(--transition), border-color var(--transition);
+    }
+    .nav-cta:hover { background: var(--bright); border-color: var(--bright); }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      position: fixed;
+      top: 16px;
+      right: 20px;
+      z-index: 1001;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .hamburger span {
+      display: block;
+      width: 26px;
+      height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transform-origin: center;
+      transition: transform 300ms ease, opacity 300ms ease, background 300ms ease;
+    }
+    .hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile overlay */
+    #mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--dark);
+      z-index: 1000;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      transform: translateX(100%);
+      transition: transform 300ms ease-in-out;
+    }
+    #mobile-menu.open { transform: translateX(0); }
+    .mobile-nav-links {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+    .mobile-nav-links a {
+      font-family: var(--font-head);
+      font-size: 1.6rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--white);
+      padding: 18px 40px;
+      width: 100%;
+      text-align: center;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      min-height: 48px;
+      transition: color var(--transition), background var(--transition);
+    }
+    .mobile-nav-links a:first-child { border-top: 1px solid rgba(255,255,255,0.1); }
+    .mobile-nav-links a:hover { color: var(--bright); background: rgba(255,255,255,0.05); }
+    .mobile-phone {
+      margin-top: 32px;
+      font-family: var(--font-head);
+      font-size: 1.4rem;
+      color: var(--bright);
+      font-weight: 600;
+    }
+    .mobile-cta {
+      margin-top: 16px;
+      padding: 14px 32px;
+      background: var(--primary);
+      color: var(--white);
+      font-family: var(--font-head);
+      font-size: 1rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    /* ─── HERO ───────────────────────────────────────── */
+    #hero {
+      position: relative;
+      height: 100vh;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      margin-top: var(--nav-h);
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url('/images/0.png') center center / cover no-repeat;
+      animation: kenburns 18s ease-in-out infinite alternate;
+      transform-origin: center center;
+    }
+    @keyframes kenburns {
+      0%   { transform: scale(1)    translateX(0)   translateY(0); }
+      100% { transform: scale(1.12) translateX(-2%) translateY(-1%); }
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        105deg,
+        rgba(6, 42, 56, 0.88) 0%,
+        rgba(15, 98, 130, 0.55) 55%,
+        rgba(6, 42, 56, 0.3) 100%
+      );
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 720px;
+      padding: 0 24px;
+      margin-left: max(24px, calc((100vw - 1160px) / 2));
+      animation: heroFadeIn 1s ease 0.2s both;
+    }
+    @keyframes heroFadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero-eyebrow {
+      font-family: var(--font-head);
+      font-size: 0.75rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--bright);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 32px;
+      height: 2px;
+      background: var(--bright);
+    }
+    .hero-title {
+      font-family: var(--font-head);
+      font-size: clamp(2.8rem, 6vw, 5rem);
+      font-weight: 700;
+      line-height: 1.0;
+      color: var(--white);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .hero-title span { color: var(--bright); }
+    .hero-sub {
+      font-family: var(--font-serif);
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: rgba(255,255,255,0.85);
+      line-height: 1.7;
+      max-width: 540px;
+      margin-bottom: 32px;
+    }
+    .hero-cta-group {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 44px;
+    }
+    .hero-cta {
+      font-family: var(--font-head);
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 16px 32px;
+      background: var(--primary);
+      color: var(--white);
+      border: 2px solid var(--primary);
+      cursor: pointer;
+      transition: background var(--transition), border-color var(--transition);
+    }
+    .hero-cta:hover { background: var(--bright); border-color: var(--bright); }
+    .hero-phone-link {
+      font-family: var(--font-head);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--white);
+      letter-spacing: 0.05em;
+      border-bottom: 2px solid var(--bright);
+      padding-bottom: 2px;
+      transition: color var(--transition);
+    }
+    .hero-phone-link:hover { color: var(--bright); }
+    .hero-badges {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .hero-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-head);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.8);
+    }
+    .hero-badge-icon {
+      width: 32px;
+      height: 32px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    /* ─── SERVICES ───────────────────────────────────── */
+    #services {
+      background: var(--pale);
+      padding: 96px 0;
+    }
+    .services-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+    .services-header .rule { margin: 16px auto 0; }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+    }
+    .service-card {
+      background: var(--white);
+      overflow: hidden;
+      transition: transform var(--transition), box-shadow var(--transition);
+      position: relative;
+    }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(15,98,130,0.18); }
+    .service-card-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+      filter: saturate(0.85);
+      transition: filter var(--transition), transform var(--transition);
+    }
+    .service-card:hover .service-card-img { filter: saturate(1.1); transform: scale(1.03); }
+    .service-card-img-wrap { overflow: hidden; }
+    .service-card-body {
+      padding: 24px;
+      border-top: 3px solid var(--primary);
+    }
+    .service-card-title {
+      font-family: var(--font-head);
+      font-size: 1.2rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--dark);
+      margin-bottom: 10px;
+      letter-spacing: 0.03em;
+    }
+    .service-card-text {
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    /* ─── REVIEWS ────────────────────────────────────── */
+    #reviews {
+      background: var(--dark);
+      padding: 96px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    #reviews::before {
+      content: '"';
+      position: absolute;
+      top: -40px;
+      left: -20px;
+      font-family: var(--font-serif);
+      font-size: 400px;
+      color: rgba(46,173,212,0.04);
+      line-height: 1;
+      pointer-events: none;
+      user-select: none;
+    }
+    .reviews-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+    .reviews-header .section-title { color: var(--white); }
+    .reviews-header .section-label { color: var(--bright); }
+    .reviews-header .rule { margin: 16px auto 0; border-color: var(--bright); }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+    .review-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(46,173,212,0.2);
+      padding: 32px;
+      position: relative;
+      transition: border-color var(--transition), background var(--transition);
+    }
+    .review-card:hover {
+      border-color: var(--bright);
+      background: rgba(255,255,255,0.08);
+    }
+    .review-stars {
+      color: #f5c842;
+      font-size: 1rem;
+      letter-spacing: 2px;
+      margin-bottom: 16px;
+    }
+    .review-text {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.95rem;
+      line-height: 1.75;
+      color: rgba(255,255,255,0.85);
+      margin-bottom: 20px;
+    }
+    .review-author {
+      font-family: var(--font-head);
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--bright);
+    }
+    .review-location {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.4);
+      margin-top: 2px;
+    }
+    .reviews-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .google-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid rgba(46,173,212,0.3);
+      padding: 14px 24px;
+      background: rgba(255,255,255,0.04);
+    }
+    .google-badge-stars { color: #f5c842; font-size: 1.1rem; letter-spacing: 2px; }
+    .google-badge-text {
+      font-family: var(--font-head);
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      color: rgba(255,255,255,0.7);
+    }
+    .google-badge-score {
+      font-family: var(--font-head);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    /* ─── STATS BAR ──────────────────────────────────── */
+    #stats {
+      background: var(--primary);
+      padding: 0;
+      border-top: 3px solid var(--bright);
+      border-bottom: 3px solid var(--dark);
+    }
+    .stats-inner {
+      display: flex;
+      align-items: stretch;
+    }
+    .stat-item {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 36px 20px;
+      border-right: 1px solid rgba(255,255,255,0.15);
+      text-align: center;
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-number {
+      font-family: var(--font-head);
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .stat-label {
+      font-family: var(--font-head);
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.75);
+    }
+
+    /* ─── ABOUT ──────────────────────────────────────── */
+    #about {
+      background: var(--white);
+      padding: 96px 0;
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+    .about-images {
+      position: relative;
+      height: 520px;
+    }
+    .about-img-main {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 78%;
+      height: 420px;
+      object-fit: cover;
+      object-position: top;
+      border: 4px solid var(--white);
+      box-shadow: 0 12px 40px rgba(15,98,130,0.2);
+    }
+    .about-img-secondary {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 58%;
+      height: 260px;
+      object-fit: cover;
+      border: 4px solid var(--white);
+      box-shadow: 0 12px 40px rgba(15,98,130,0.2);
+    }
+    .about-img-accent {
+      position: absolute;
+      bottom: 100px;
+      left: 10px;
+      background: var(--primary);
+      color: var(--white);
+      padding: 16px 20px;
+      font-family: var(--font-head);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      z-index: 2;
+    }
+    .about-img-accent strong {
+      display: block;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .about-content { }
+    .about-trust-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 32px;
+    }
+    .trust-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border: 2px solid var(--tint);
+      font-family: var(--font-head);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: var(--pale);
+    }
+    .about-body {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: var(--text);
+    }
+    .about-body p + p { margin-top: 1em; }
+
+    /* ─── WHY KEN MURRAY'S ───────────────────────────── */
+    #why {
+      background: var(--pale);
+      padding: 96px 0;
+    }
+    .why-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+    .why-header .rule { margin: 16px auto 0; }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 2px;
+    }
+    .why-card {
+      background: var(--white);
+      padding: 36px 24px;
+      text-align: center;
+      border-top: 4px solid transparent;
+      transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+    }
+    .why-card:hover {
+      border-color: var(--primary);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(15,98,130,0.14);
+    }
+    .why-icon {
+      width: 56px;
+      height: 56px;
+      background: var(--pale);
+      border: 2px solid var(--tint);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 1.5rem;
+      transition: background var(--transition), border-color var(--transition);
+    }
+    .why-card:hover .why-icon {
+      background: var(--primary);
+      border-color: var(--primary);
+    }
+    .why-card:hover .why-icon svg path,
+    .why-card:hover .why-icon svg rect,
+    .why-card:hover .why-icon svg circle,
+    .why-card:hover .why-icon svg polyline,
+    .why-card:hover .why-icon svg line { stroke: white; }
+    .why-title {
+      font-family: var(--font-head);
+      font-size: 1rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--dark);
+      margin-bottom: 12px;
+    }
+    .why-text {
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    /* ─── SERVICE AREA ───────────────────────────────── */
+    #service-area {
+      background: var(--dark);
+      padding: 80px 0;
+    }
+    .area-inner {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .area-heading .section-title { color: var(--white); }
+    .area-heading .section-label { color: var(--bright); }
+    .area-heading .rule { border-color: var(--bright); }
+    .area-heading p {
+      font-family: var(--font-serif);
+      font-style: italic;
+      color: rgba(255,255,255,0.65);
+      font-size: 0.95rem;
+      max-width: 260px;
+      margin-top: 12px;
+    }
+    .area-cities {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .city-pill {
+      font-family: var(--font-head);
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 8px 16px;
+      border: 1px solid rgba(46,173,212,0.35);
+      color: rgba(255,255,255,0.8);
+      background: rgba(255,255,255,0.04);
+      transition: background var(--transition), border-color var(--transition), color var(--transition);
+      cursor: default;
+    }
+    .city-pill:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--white);
+    }
+    .city-pill.home {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--white);
+    }
+
+    /* ─── FAQ ────────────────────────────────────────── */
+    #faq {
+      background: var(--white);
+      padding: 96px 0;
+    }
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 80px;
+      align-items: start;
+    }
+    .faq-sidebar { position: sticky; top: calc(var(--nav-h) + 24px); }
+    .faq-sidebar .section-title { font-size: 2.2rem; }
+    .faq-sidebar p {
+      font-family: var(--font-serif);
+      font-style: italic;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin-top: 16px;
+    }
+    .faq-sidebar .btn { margin-top: 24px; }
+    .faq-list { }
+    .faq-item {
+      border-bottom: 1px solid var(--tint);
+    }
+    .faq-item:first-child { border-top: 1px solid var(--tint); }
+    .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      background: none;
+      border: none;
+      text-align: left;
+      padding: 24px 0;
+      cursor: pointer;
+      gap: 16px;
+    }
+    .faq-q-text {
+      font-family: var(--font-head);
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--dark);
+    }
+    .faq-icon {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border: 2px solid var(--tint);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 1.2rem;
+      font-weight: 300;
+      transition: background var(--transition), border-color var(--transition), transform var(--transition);
+      line-height: 1;
+    }
+    .faq-item.open .faq-icon {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--white);
+      transform: rotate(45deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 350ms ease;
+    }
+    .faq-item.open .faq-answer { max-height: 300px; }
+    .faq-answer-inner {
+      font-family: var(--font-serif);
+      font-size: 0.98rem;
+      line-height: 1.75;
+      color: var(--muted);
+      padding-bottom: 24px;
+    }
+
+    /* ─── FOOTER / CONTACT ───────────────────────────── */
+    #contact {
+      background: var(--dark);
+      padding: 96px 0 0;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      padding-bottom: 80px;
+    }
+    .contact-info .section-title { color: var(--white); }
+    .contact-info .section-label { color: var(--bright); }
+    .contact-info .rule { border-color: var(--bright); }
+    .contact-detail {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .contact-detail-icon {
+      width: 36px;
+      height: 36px;
+      background: rgba(46,173,212,0.1);
+      border: 1px solid rgba(46,173,212,0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .contact-detail-text {
+      font-family: var(--font-head);
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      color: rgba(255,255,255,0.75);
+      line-height: 1.5;
+    }
+    .contact-detail-text a {
+      color: var(--bright);
+      transition: color var(--transition);
+    }
+    .contact-detail-text a:hover { color: var(--white); }
+    .contact-detail-text strong {
+      display: block;
+      color: var(--white);
+      margin-bottom: 2px;
+    }
+    .contact-hours {
+      margin-top: 28px;
+      padding: 20px;
+      border: 1px solid rgba(46,173,212,0.2);
+      background: rgba(255,255,255,0.03);
+    }
+    .contact-hours-title {
+      font-family: var(--font-head);
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--bright);
+      margin-bottom: 10px;
+    }
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-head);
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.65);
+      padding: 4px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .hours-row:last-child { border-bottom: none; }
+    .hours-row span:last-child { color: var(--white); }
+
+    /* Contact Form */
+    .contact-form-wrap {}
+    .contact-form-title {
+      font-family: var(--font-head);
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--white);
+      margin-bottom: 28px;
+    }
+    .form-group {
+      margin-bottom: 16px;
+    }
+    .form-group label {
+      display: block;
+      font-family: var(--font-head);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.55);
+      margin-bottom: 6px;
+    }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(46,173,212,0.25);
+      color: var(--white);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      padding: 12px 14px;
+      outline: none;
+      transition: border-color var(--transition), background var(--transition);
+      appearance: none;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: var(--bright);
+      background: rgba(255,255,255,0.08);
+    }
+    .form-group textarea { resize: vertical; min-height: 110px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-submit {
+      width: 100%;
+      padding: 16px;
+      background: var(--primary);
+      color: var(--white);
+      border: 2px solid var(--primary);
+      font-family: var(--font-head);
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background var(--transition), border-color var(--transition);
+    }
+    .form-submit:hover { background: var(--bright); border-color: var(--bright); }
+
+    /* Footer bottom */
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding: 24px 0;
+    }
+    .footer-bottom-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-bottom-text {
+      font-family: var(--font-head);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      color: rgba(255,255,255,0.35);
+    }
+    .footer-bottom-links {
+      display: flex;
+      gap: 20px;
+    }
+    .footer-bottom-links a {
+      font-family: var(--font-head);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      color: rgba(255,255,255,0.35);
+      transition: color var(--transition);
+    }
+    .footer-bottom-links a:hover { color: var(--bright); }
+    .footer-social {
+      display: flex;
+      gap: 10px;
+    }
+    .footer-social a {
+      width: 34px;
+      height: 34px;
+      border: 1px solid rgba(255,255,255,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.45);
+      font-size: 0.85rem;
+      transition: border-color var(--transition), color var(--transition), background var(--transition);
+    }
+    .footer-social a:hover {
+      border-color: var(--bright);
+      color: var(--white);
+      background: var(--primary);
+    }
+
+    /* SVG icons */
+    .icon { stroke: var(--primary); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-white { stroke: rgba(255,255,255,0.7); }
+
+    /* ─── RESPONSIVE ─────────────────────────────────── */
+    @media (max-width: 1024px) {
+      .why-grid { grid-template-columns: repeat(3, 1fr); }
+      .why-card:nth-child(4),
+      .why-card:nth-child(5) { grid-column: span 1; }
+      .why-grid .why-card:nth-last-child(-n+2) {
+        grid-column: span 1;
+      }
+      /* center last row of 2 */
+    }
+
+    @media (max-width: 900px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .reviews-grid { grid-template-columns: 1fr 1fr; }
+      .about-grid { grid-template-columns: 1fr; gap: 40px; }
+      .about-images { height: 340px; }
+      .about-img-main { width: 70%; height: 300px; }
+      .about-img-secondary { width: 55%; height: 200px; }
+      .faq-grid { grid-template-columns: 1fr; gap: 40px; }
+      .faq-sidebar { position: static; }
+      .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+      .area-inner { grid-template-columns: 1fr; gap: 32px; }
+      .stats-inner { flex-wrap: wrap; }
+      .stat-item { flex: 1 1 33%; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.15); }
+      .stat-item:last-child { border-bottom: none; }
+    }
+
+    @media (max-width: 1080px) {
+      .hamburger { display: flex; }
+      #mobile-menu { display: flex; }
+      .nav-links, .nav-right { display: none; }
+      #nav .nav-logo img { height: 36px; }
+    }
+
+    @media (max-width: 768px) {
+
+      .services-grid { grid-template-columns: 1fr; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr 1fr; }
+      .why-card:nth-child(5) { grid-column: span 2; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-bottom-inner { flex-direction: column; text-align: center; }
+      .hero-badges { gap: 12px; }
+
+      .stats-inner { flex-direction: column; }
+      .stat-item { width: 100%; border-bottom: 1px solid rgba(255,255,255,0.15); border-right: none; }
+      .stat-item:last-child { border-bottom: none; }
+    }
+
+    @media (max-width: 480px) {
+      .why-grid { grid-template-columns: 1fr; }
+      .why-card:nth-child(5) { grid-column: span 1; }
+    }
+
+    /* Scroll-triggered fade-in */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .fade-up-delay-1 { transition-delay: 0.1s; }
+    .fade-up-delay-2 { transition-delay: 0.2s; }
+    .fade-up-delay-3 { transition-delay: 0.3s; }
+    .fade-up-delay-4 { transition-delay: 0.4s; }
+    .fade-up-delay-5 { transition-delay: 0.5s; }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════════════ -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="#hero" class="nav-logo" aria-label="Ken Murray's — Home">
+      <img src="/logos/logo.png" alt="Ken Murray's Air Conditioning & Heating" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#service-area">Service Area</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="tel:9722547643" class="nav-phone" aria-label="Call us at 972-254-7643">(972) 254-7643</a>
+      <a href="#contact" class="nav-cta">Get a Free Estimate</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Hamburger -->
+<button class="hamburger" id="hamburger-btn" aria-expanded="false" aria-label="Open menu" aria-controls="mobile-menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+  <nav class="mobile-nav-links">
+    <a href="#services">Services</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#about">About</a>
+    <a href="#why">Why Us</a>
+    <a href="#service-area">Service Area</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="tel:9722547643" class="mobile-phone">(972) 254-7643</a>
+  <a href="#contact" class="mobile-cta">Get a Free Estimate</a>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Irving, TX &amp; the DFW Metroplex</p>
+    <h1 class="hero-title">Irving's Most Trusted<br><span>Home Comfort</span><br>Experts</h1>
+    <p class="hero-sub">Family-owned AC &amp; heating service serving DFW since 1976 — honest work, fair prices, and a phone call that always gets answered.</p>
+    <div class="hero-cta-group">
+      <a href="#contact" class="hero-cta">Get a Free Estimate</a>
+      <a href="tel:9722547643" class="hero-phone-link">Call (972) 254-7643</a>
+    </div>
+    <div class="hero-badges">
+      <div class="hero-badge">
+        <div class="hero-badge-icon">⭐</div>
+        5.0 Google Rating
+      </div>
+      <div class="hero-badge">
+        <div class="hero-badge-icon">🏠</div>
+        49 Years in Business
+      </div>
+      <div class="hero-badge">
+        <div class="hero-badge-icon">✓</div>
+        Licensed &amp; Insured
+      </div>
+      <div class="hero-badge">
+        <div class="hero-badge-icon">🔧</div>
+        Lennox Dealer
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     SERVICES
+════════════════════════════════════════════════════ -->
+<section id="services">
+  <div class="container">
+    <div class="services-header fade-up">
+      <p class="section-label">What We Do</p>
+      <h2 class="section-title">HVAC <span>Services</span></h2>
+      <hr class="rule" />
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card fade-up fade-up-delay-1">
+        <div class="service-card-img-wrap">
+          <img src="/images/1.webp" alt="HVAC technician using refrigerant gauges to diagnose AC repair" class="service-card-img" />
+        </div>
+        <div class="service-card-body">
+          <h3 class="service-card-title">AC Repair</h3>
+          <p class="service-card-text">Fast diagnosis and same-day service when available. We stock Lennox parts on the truck — so most repairs are done in one visit, not a week later.</p>
+        </div>
+      </div>
+
+      <div class="service-card fade-up fade-up-delay-2">
+        <div class="service-card-img-wrap">
+          <img src="/images/16.webp" alt="Three Lennox AC units installed at DFW home" class="service-card-img" />
+        </div>
+        <div class="service-card-body">
+          <h3 class="service-card-title">AC Installation</h3>
+          <p class="service-card-text">New system installs done right the first time. We size the unit to your home — no upsells, no unnecessary upgrades, no surprises on the final bill.</p>
+        </div>
+      </div>
+
+      <div class="service-card fade-up fade-up-delay-3">
+        <div class="service-card-img-wrap">
+          <img src="/images/15.webp" alt="Lennox furnace repair open in utility closet" class="service-card-img" />
+        </div>
+        <div class="service-card-body">
+          <h3 class="service-card-title">Heating &amp; Furnace Repair</h3>
+          <p class="service-card-text">From gas furnaces to heat pumps, we diagnose and repair heating issues quickly — even in the middle of a cold snap when you need it most.</p>
+        </div>
+      </div>
+
+      <div class="service-card fade-up fade-up-delay-1">
+        <div class="service-card-img-wrap">
+          <img src="/images/24.webp" alt="New Lennox furnace installed in utility closet" class="service-card-img" />
+        </div>
+        <div class="service-card-body">
+          <h3 class="service-card-title">Furnace Installation</h3>
+          <p class="service-card-text">High-efficiency Lennox furnaces installed by technicians who've been doing this 20+ years. We pay attention to the details others overlook.</p>
+        </div>
+      </div>
+
+      <div class="service-card fade-up fade-up-delay-2">
+        <div class="service-card-img-wrap">
+          <img src="/images/22.webp" alt="Smart thermostat installed showing 71 degrees" class="service-card-img" />
+        </div>
+        <div class="service-card-body">
+          <h3 class="service-card-title">Preventative Maintenance</h3>
+          <p class="service-card-text">Seasonal tune-ups keep your system running efficiently and catch small problems before they become expensive ones. Ask about our maintenance plans.</p>
+        </div>
+      </div>
+
+      <div class="service-card fade-up fade-up-delay-3">
+        <div class="service-card-img-wrap">
+          <img src="/images/5.webp" alt="Full attic HVAC system with ductwork installed" class="service-card-img" />
+        </div>
+        <div class="service-card-body">
+          <h3 class="service-card-title">Ductwork &amp; Attic Systems</h3>
+          <p class="service-card-text">Full attic system installs, duct repairs, and multi-unit configurations. We've handled every type of setup DFW homes can throw at us.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     REVIEWS
+════════════════════════════════════════════════════ -->
+<section id="reviews">
+  <div class="container">
+    <div class="reviews-header fade-up">
+      <p class="section-label">What Customers Say</p>
+      <h2 class="section-title">Real <span style="color:var(--bright)">Reviews</span></h2>
+      <hr class="rule" style="border-color:var(--bright);margin:16px auto 0;" />
+    </div>
+    <div class="reviews-grid">
+
+      <div class="review-card fade-up fade-up-delay-1">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Their quote was almost half what the other company quoted for the same repairs. Ken and his team run this business with integrity. Fair. Honest. Professional."</p>
+        <p class="review-author">Brent Skill</p>
+        <p class="review-location">Irving, TX · Google Review</p>
+      </div>
+
+      <div class="review-card fade-up fade-up-delay-2">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"We have been customers for more than 30 years. Alex, the technician, was outstanding — he serviced our air conditioner and had us feeling like we had purchased a brand new unit."</p>
+        <p class="review-author">Willie &amp; Sharon DeBerry</p>
+        <p class="review-location">Irving, TX · Google Review</p>
+      </div>
+
+      <div class="review-card fade-up fade-up-delay-3">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Alex and his son are perfectionists and so very professional. They installed a new heating and air unit. They left everything clean and were so considerate. I highly recommend Ken Murray!"</p>
+        <p class="review-author">Gretchen B.</p>
+        <p class="review-location">Irving, TX · Yelp Review</p>
+      </div>
+
+    </div>
+    <div class="reviews-badge fade-up">
+      <div class="google-badge">
+        <span class="google-badge-score">5.0</span>
+        <span class="google-badge-stars">★★★★★</span>
+        <span class="google-badge-text">36 Google Reviews</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     STATS BAR
+════════════════════════════════════════════════════ -->
+<section id="stats">
+  <div class="container">
+    <div class="stats-inner">
+      <div class="stat-item fade-up">
+        <div class="stat-number">49</div>
+        <div class="stat-label">Years in Business</div>
+      </div>
+      <div class="stat-item fade-up fade-up-delay-1">
+        <div class="stat-number">3</div>
+        <div class="stat-label">Generations of Family Ownership</div>
+      </div>
+      <div class="stat-item fade-up fade-up-delay-2">
+        <div class="stat-number">20+</div>
+        <div class="stat-label">Avg. Tech Tenure (Years)</div>
+      </div>
+      <div class="stat-item fade-up fade-up-delay-3">
+        <div class="stat-number">5.0</div>
+        <div class="stat-label">Stars on Google</div>
+      </div>
+      <div class="stat-item fade-up fade-up-delay-4">
+        <div class="stat-number">1000s</div>
+        <div class="stat-label">DFW Families Served</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-images fade-up">
+        <img src="/images/13.webp" alt="Ken Murray's technician on the job in DFW" class="about-img-main" />
+        <img src="/images/8.webp" alt="Ken Murray's service trucks in a DFW driveway" class="about-img-secondary" />
+        <div class="about-img-accent">
+          <strong>1976</strong>
+          Est. Irving, TX
+        </div>
+      </div>
+      <div class="about-content fade-up fade-up-delay-2">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title">Three Generations.<br><span>One Standard.</span></h2>
+        <hr class="rule" />
+        <div class="about-body">
+          <p>Ken Murray started this company the very next day after graduation in 1976 — and never looked back. What began as a two-man operation has grown into one of the most trusted HVAC names in DFW, built entirely on reputation, referrals, and doing right by every customer.</p>
+          <p>For nearly five decades, we've remained family-owned and operated. Our technicians average over 20 years with us — that low turnover isn't an accident. It's what happens when you build a company people actually want to work for and customers actually want to call.</p>
+          <p>Our goal has never been to be the biggest. Just the best. And if you give us a call, we think you'll understand why thousands of DFW families have trusted us with their home comfort — year after year.</p>
+        </div>
+        <div class="about-trust-badges">
+          <span class="trust-badge">✓ Licensed &amp; Insured</span>
+          <span class="trust-badge">✓ Lennox Authorized Dealer</span>
+          <span class="trust-badge">✓ Family Owned &amp; Operated</span>
+          <span class="trust-badge">✓ Serving DFW Since 1976</span>
+          <span class="trust-badge">✓ TACLA License</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     WHY KEN MURRAY'S
+════════════════════════════════════════════════════ -->
+<section id="why">
+  <div class="container">
+    <div class="why-header fade-up">
+      <p class="section-label">The Difference</p>
+      <h2 class="section-title">Why <span>Ken Murray's</span></h2>
+      <hr class="rule" />
+    </div>
+    <div class="why-grid">
+
+      <div class="why-card fade-up fade-up-delay-1">
+        <div class="why-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" class="icon">
+            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+          </svg>
+        </div>
+        <h3 class="why-title">We Answer the Phone</h3>
+        <p class="why-text">Weekends, evenings, holidays — Melissa picks up when other companies send you to voicemail. Real people, real responses, every time.</p>
+      </div>
+
+      <div class="why-card fade-up fade-up-delay-2">
+        <div class="why-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" class="icon">
+            <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+          </svg>
+        </div>
+        <h3 class="why-title">Parts on the Truck</h3>
+        <p class="why-text">We stock Lennox parts so most repairs happen same visit. No waiting a week for a part to be ordered or picked up at a warehouse.</p>
+      </div>
+
+      <div class="why-card fade-up fade-up-delay-3">
+        <div class="why-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" class="icon">
+            <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
+          </svg>
+        </div>
+        <h3 class="why-title">Fair, Honest Pricing</h3>
+        <p class="why-text">We quote what the job needs — nothing more. No inflated diagnostics, no pressure to buy a new unit when a repair will do, no surprises.</p>
+      </div>
+
+      <div class="why-card fade-up fade-up-delay-4">
+        <div class="why-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" class="icon">
+            <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+        </div>
+        <h3 class="why-title">Family Owned Since 1976</h3>
+        <p class="why-text">Three generations. Ken started the day after graduation and built this company on relationships, not transactions. That culture is still here today.</p>
+      </div>
+
+      <div class="why-card fade-up fade-up-delay-5">
+        <div class="why-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" class="icon">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+          </svg>
+        </div>
+        <h3 class="why-title">Technicians Who Stay</h3>
+        <p class="why-text">Our techs average 20+ years with us. When you call Ken Murray's, you get experience and expertise — not someone on their second week on the job.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     SERVICE AREA
+════════════════════════════════════════════════════ -->
+<section id="service-area">
+  <div class="container">
+    <div class="area-inner">
+      <div class="area-heading fade-up">
+        <p class="section-label">Where We Work</p>
+        <h2 class="section-title" style="color:var(--white)">DFW <span style="color:var(--bright)">Service<br>Area</span></h2>
+        <hr class="rule" style="border-color:var(--bright);" />
+        <p>Based in Irving and proud to serve homeowners across the Metroplex.</p>
+      </div>
+      <div class="area-cities fade-up fade-up-delay-2">
+        <span class="city-pill home">Irving ★</span>
+        <span class="city-pill">Coppell</span>
+        <span class="city-pill">Las Colinas</span>
+        <span class="city-pill">Grand Prairie</span>
+        <span class="city-pill">Carrollton</span>
+        <span class="city-pill">Farmers Branch</span>
+        <span class="city-pill">Bedford</span>
+        <span class="city-pill">Euless</span>
+        <span class="city-pill">Hurst</span>
+        <span class="city-pill">Grapevine</span>
+        <span class="city-pill">Flower Mound</span>
+        <span class="city-pill">Lewisville</span>
+        <span class="city-pill">Addison</span>
+        <span class="city-pill">Dallas</span>
+        <span class="city-pill">Fort Worth</span>
+        <span class="city-pill">Southlake</span>
+        <span class="city-pill">Keller</span>
+        <span class="city-pill">+ Surrounding DFW Areas</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     FAQ
+════════════════════════════════════════════════════ -->
+<section id="faq">
+  <div class="container">
+    <div class="faq-grid">
+      <div class="faq-sidebar fade-up">
+        <p class="section-label">Common Questions</p>
+        <h2 class="section-title">Got <span>Questions?</span></h2>
+        <hr class="rule" />
+        <p>We get these a lot — so we answered them here. Still have more? Give us a call and we'll talk it through.</p>
+        <a href="tel:9722547643" class="btn" style="margin-top:24px;display:inline-block;">Call (972) 254-7643</a>
+      </div>
+      <div class="faq-list fade-up fade-up-delay-2">
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-q-text">How do I know if I need a repair or a full replacement?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">As a general rule, if your system is under 10 years old and the repair cost is less than half the cost of a new unit, repair is usually the right call. If it's 15+ years old, needs frequent repairs, or can't keep up on hot Texas days, replacement often makes more financial sense. We'll always give you an honest assessment — we won't push a new unit if your existing one has life in it.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-q-text">How often should I have my HVAC system serviced?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Twice a year is the standard recommendation — once in spring before cooling season and once in fall before heating season. Regular maintenance extends the life of your equipment, improves efficiency, and catches small issues before they turn into emergency calls on the hottest day of the year.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-q-text">What brands do you work with?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">We're an authorized Lennox dealer and carry Lennox parts on our trucks — which means faster repairs and no waiting on orders for common components. That said, our technicians are experienced with all major HVAC brands including Carrier, Trane, Rheem, York, and others. Whatever you have, we can work on it.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-q-text">Do you offer after-hours or emergency service?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Yes. We're known for answering the phone when others don't — evenings, Saturdays, even Sundays. If your AC goes out on a Friday night in July or your furnace stops working on a cold December morning, give us a call. We'll do everything we can to get someone to you as quickly as possible.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-q-text">How long does a new system installation take?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Most standard residential installations are completed in a single day. More complex jobs — like attic units, multi-system homes, or installs with ductwork modifications — may take longer. We always give you a clear timeframe upfront so you can plan accordingly. Our crews don't leave until the job is done right.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-q-text">What size AC unit does my home need?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Sizing depends on your home's square footage, ceiling height, insulation, window placement, and sun exposure. An oversized unit will short-cycle and leave your home humid; an undersized unit will run constantly and never fully cool. We always do a proper load calculation before recommending a system — because the right-sized unit costs less to run and lasts longer.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     CONTACT / FOOTER
+════════════════════════════════════════════════════ -->
+<footer id="contact">
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="contact-info fade-up">
+        <p class="section-label">Get In Touch</p>
+        <h2 class="section-title" style="color:var(--white)">Ready for <span style="color:var(--bright)">Comfort?</span></h2>
+        <hr class="rule" style="border-color:var(--bright);" />
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" class="icon icon-white">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </div>
+          <div class="contact-detail-text">
+            <strong>Phone</strong>
+            <a href="tel:9722547643">(972) 254-7643</a>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" class="icon icon-white">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div class="contact-detail-text">
+            <strong>Address</strong>
+            2733 Conflans Rd<br />Irving, TX 75061
+          </div>
+        </div>
+
+        <div class="contact-hours">
+          <p class="contact-hours-title">Business Hours</p>
+          <div class="hours-row"><span>Monday – Friday</span><span>8:00 AM – 6:30 PM</span></div>
+          <div class="hours-row"><span>Saturday</span><span>By Appointment</span></div>
+          <div class="hours-row"><span>Sunday</span><span>Emergency Calls</span></div>
+          <div class="hours-row"><span>After Hours</span><span>Call Us — We Answer</span></div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap fade-up fade-up-delay-2">
+        <p class="contact-form-title">Get a Free Estimate</p>
+        <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact" />
+          <p style="display:none"><label>Don't fill this out: <input name="bot-field" /></label></p>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(972) 555-0100" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service">
+              <option value="">Select a service...</option>
+              <option>AC Repair</option>
+              <option>AC Installation</option>
+              <option>Heating / Furnace Repair</option>
+              <option>Furnace Installation</option>
+              <option>Preventative Maintenance</option>
+              <option>Ductwork / Attic System</option>
+              <option>Not Sure — Need Diagnosis</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Us What's Going On</label>
+            <textarea id="message" name="message" placeholder="Describe the issue or what you need..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send My Request</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="footer-bottom-inner">
+        <span class="footer-bottom-text">© 2025 Ken Murray's Air Conditioning &amp; Heating · 2733 Conflans Rd, Irving, TX 75061 · TACL License</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="tel:9722547643">(972) 254-7643</a>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ═══════════════════════════════════════════════════
+     SCHEMA MARKUP
+════════════════════════════════════════════════════ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HVACBusiness",
+  "name": "Ken Murray's Air Conditioning & Heating",
+  "image": "/images/0.png",
+  "url": "https://kenmurraysac.com",
+  "telephone": "+19722547643",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2733 Conflans Rd",
+    "addressLocality": "Irving",
+    "addressRegion": "TX",
+    "postalCode": "75061",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 32.8400,
+    "longitude": -97.0041
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "08:00",
+      "closes": "18:30"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "36"
+  },
+  "description": "Family-owned HVAC service in Irving, TX since 1976. AC repair, heating, furnace installation & maintenance across DFW.",
+  "priceRange": "$$",
+  "areaServed": ["Irving","Coppell","Grand Prairie","Carrollton","Dallas","Fort Worth","DFW Metroplex"],
+  "foundingDate": "1976"
+}
+</script>
+
+
+<!-- ═══════════════════════════════════════════════════
+     JAVASCRIPT
+════════════════════════════════════════════════════ -->
+<script>
+  // ── Hamburger Menu ──────────────────────────────
+  const hamburger = document.getElementById('hamburger-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const mobileLinks = mobileMenu.querySelectorAll('a');
+
+  function openMenu() {
+    mobileMenu.classList.add('open');
+    hamburger.setAttribute('aria-expanded', 'true');
+    hamburger.setAttribute('aria-label', 'Close menu');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMenu() {
+    mobileMenu.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+    hamburger.setAttribute('aria-label', 'Open menu');
+    document.body.style.overflow = '';
+  }
+
+  hamburger.addEventListener('click', () => {
+    hamburger.getAttribute('aria-expanded') === 'true' ? closeMenu() : openMenu();
+  });
+  mobileLinks.forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+
+  // ── FAQ Accordion ───────────────────────────────
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  // ── Scroll Fade-in ──────────────────────────────
+  const fadeEls = document.querySelectorAll('.fade-up');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  fadeEls.forEach(el => observer.observe(el));
+
+  // ── Smooth active nav highlight ─────────────────
+  const sections = document.querySelectorAll('section[id], footer[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+      if (window.scrollY >= section.offsetTop - 100) current = section.getAttribute('id');
+    });
+    navLinks.forEach(link => {
+      link.style.color = link.getAttribute('href') === '#' + current ? 'var(--bright)' : '';
+    });
+  }, { passive: true });
+</script>
+
+</body>
+</html>
